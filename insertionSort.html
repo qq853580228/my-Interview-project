@@ -16,7 +16,7 @@
     function insertionSort(arr = []) {
       const length = arr.length;
       if (length < 2) return arr;
-      for (let i = 1; i < 4; i++) {
+      for (let i = 1; i < length; i++) {
         const temp = arr[i];
         let j = i - 1; // 默认已排序的元素
         // 在已排序的队列进行从后到前的比较
